@@ -1,7 +1,10 @@
 .env
+**/.env
 __pycache__/
 *.pyc
 .venv/
+.venv_p03/
+**/.venv*/
 
 # Abaikan folder output LoRA dan weights besar
 lora_adapter/
@@ -9,3 +12,8 @@ output_lora/
 *.safetensors
 *.bin
 *.pt
+
+# Abaikan Vector DB & file database SQLite lokal
+chroma_db/
+**/chroma_db/
+*.db
