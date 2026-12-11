@@ -1,0 +1,22 @@
+{
+  "summary": {
+    "faithfulness": 1.0,
+    "answer_relevance": 1.0,
+    "hallucination": 1.0,
+    "n": 2
+  },
+  "results": [
+    {
+      "question": "What is RAG?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "hallucination": 1.0
+    },
+    {
+      "question": "What vector database is best for local development?",
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "hallucination": 1.0
+    }
+  ]
+}
